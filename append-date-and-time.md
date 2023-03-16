@@ -1,5 +1,4 @@
 #!/bin/bash
-# SCRIPT CURRENTLY INCOMPLETE
 
 # Append date and time
 # Stanley L. Ferguson III
@@ -12,4 +11,4 @@ cp /var/log/syslog .
 
 # append current date and time to the file
 
-'date +%Y%m%d' 
+/var/log/syslog --'date'
